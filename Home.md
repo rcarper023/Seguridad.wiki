@@ -148,3 +148,66 @@ Con este comando lo que hacemos para obtener la clave del usuario
 Por último, haremos un john –show y el fichero que hemos creado anteriormente para mostrar la contraseña:
 
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/4a0fd823-366f-462c-9d18-619f834df20f)
+
+6) Realiza un listado de este tipo de herramientas y analiza la instalación y configuración de 2 congeladores.
+
+-	Deep Freeze: es un administrador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. El funcionamiento es muy sencillo, protege las unidades del ordenador donde se encuentre instalado, impidiendo que se pueda guardar ningún tipo de archivo, y por tanto se presenta como una barrera clara para que los virus u otros archivos malignos queden instalados en el ordenador.
+
+-	Toolwiz Time Freeze es una herramienta de seguridad que te permitirá probar programas y realizar experimentos en Windows sin miedo a perder datos o la estabilidad del sistema. Esta herramienta también permite bloquear archivos y carpetas con contraseña para que no puedas borrarlos accidentalmente o por culpa de una aplicación o programa dañino.
+
+-	Reboot Restore Rx es la herramienta perfecta a la hora de usar ordenadores que sean de libre acceso al público como en bibliotecas, aulas de informática, etc. Ya que esta utilidad nos permite deshacer todos los cambios que se hayan realizado durante su uso al reiniciar Windows.
+
+-	SmartShield crea un espacio virtual en el que todos los cambios no deseados, incluida las infecciones por malware y ransomware, se eliminarán al reiniciar, liberando al usuario de peligros complejos al realizar sus habituales tareas diarias sin comprometer la integridad del sistema
+
+Podemos encontrar también en window:
+•	Clean Slate de Fortres Grand
+•	SafeShield de Filestream
+•	Rextore de Crucial Solutions
+•	Shadow Defender de SD
+En Mac OS
+•	Deep Freeze
+•	SmartShield
+En Linux
+•	Dafturn Ofris de Deffa
+•	FSProtect de V13
+•	Lethe de Lihuen
+En esta práctica vamos a mostrar la instalación de las siguientes herramientas:
+Reboot Restore RX3
+Iniciamos la instalación:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/ef37512a-0d8b-458a-a631-e2eead8e40fd)
+
+Seleccionamos la partición o disco que queremos proteger:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/03af22b3-c3bd-4b10-9b7c-ca7c5c3dd5cf)
+
+Reiniciamos para hacer efectiva la instalación:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/fc3b6fd6-7164-4aaf-8c35-3854cd9a0af0)
+
+Si tenemos la herramienta activada, a partir de ahora cada vez que reiniciemos el sistema volverá al estado en el que estaba justo cuando se había instalado la herramienta.
+
+Toolwiz Time Freeze
+Iniciamos la instalación:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/ee56a45a-f3f6-4127-837d-a1624782af31)
+
+Dejamos los siguientes ajustes y pinchamos en next e install.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/91705267-1418-45d6-bf15-4771bad72df0)
+
+Reiniciamos para hacer efectiva la instalación.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/86e672fd-5126-46a5-8820-e557c0fc23b5)
+
+Configuraciones importante:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/c137cc32-22ff-42c3-94b7-5184b326be9f)
+
+Si pinchamos en start time Freeze, iniciaremos la herramienta
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/8a77d02e-d212-42ff-9f91-b76a2eb18813)
+
+En esta imagen muestro que ya está la herramienta iniciada y lo siguiente es si queremos que se inicie la herramienta cada vez que se inicia el sistema.
+
+La última parte es si queremos excluir algún directorio o partición cuando la herramienta esté iniciada.
