@@ -92,3 +92,59 @@ Tablas creadas
 
 Una vez creadas las 5 tablas realizaremos el siguiente paso que es ordenarlas. Para ello usaremos el comando rsort <nombre de la tabla>.
 
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/8f37509f-b884-4770-b29a-79548c0461e4)
+
+Ahora abrimos el rcrack de forma gráfica y nos aparecerá una pantalla tal que así:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/79e22e6f-161c-45fa-ae04-0d9840fd9aab)
+
+Ahora añadiremos las contraseñas hash. Para ello pincharemos en File>Add Hashes… y añadiremos las hash.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/8ddc8b24-51e8-460e-a3a9-def83bee4d71)
+
+Ahora que hemos añadido las hash nos vamos a Rainbow Table>search rainbow table y seleccionaremos una de las tablas creadas anteriormente.
+Una vez ejecutada la tabla rainbow si todo va bien debería de aparecer la contraseña en la columna de Plaintext.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/f639a462-ed09-42c1-9abc-ab1e41602a27)
+
+4) Ataques contra contraseñasen Sistemas Windows.
+- Caso 1: Utilizar alguna de las herramientas indicadas en el tema para obtener las claves del fichero SAM de los usuarios de un S.O. Windows.
+Descargamos OPHCRACK del siguiente enlace:
+https://ophcrack.sourceforge.io/download.php
+Y también descargaremos en tablas la XP free small
+https://ophcrack.sourceforge.io/tables.php
+Una vez tengamos todo ejecutamos el programa y aparecerá una ventana tal que así:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/820ea862-982a-4865-aa25-0ff2465e92ac)
+
+Ahora añadiremos un hash en load>single hash y añadimos el hash en la parte de abajo y pinchamos en OK.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/0caa8127-e0f7-4777-a3f0-b4a631c93937)
+
+Ahora iremos a tables y pincharemos en install para agregar la tabla que hemos descargado anteriormente y nos saldrá algo tal que así:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/f5c2fb13-05c5-4654-8d2b-f962a43140c1)
+
+Por último pinchamos en crack y nos aparecerá la contraseñas desencriptada:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/ad69787f-f763-431a-9b34-b046b685aa3b)
+
+- Caso 2: Utilizar Kali (Exploits Herramienta MetaSploit en línea de comandos y Armitage GUI) para acceder al fichero SAM de un Windows. A continuación utilizando alguna de las aplicaciones que proporciona esta distribución para craquearlas.
+-Caso 3: Resetea la clave de administración utilizando alguna de las distribuciones LIVE indicadas en el tema
+
+5) Ataques contra contraseñas en Sistemas Linux
+Utiliza Backtrack y John The Ripper para descrubir las contraseñas encriptadas de un equipo Ubuntu.
+Para conseguir la contraseña de mi usuario en Kali Linux vamos a hacer lo siguiente:
+Iniciaremos con el siguiente comando:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/5c6676af-d4bf-451e-b0a4-9cd12e720f47)
+
+Este comando lo que hace es combinar dos ficheros en uno con “sudo unshadow”
+Accedemos al directorio donde se encuentra el fichero donde hemos combinado passwd y shadow y lanzamos el siguiente comando.
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/4b6c233a-c84a-4df6-81f6-9af67828c505)
+
+Con este comando lo que hacemos para obtener la clave del usuario
+Por último, haremos un john –show y el fichero que hemos creado anteriormente para mostrar la contraseña:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/4a0fd823-366f-462c-9d18-619f834df20f)
