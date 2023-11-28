@@ -61,7 +61,8 @@ Accederemos al fichero para editarlo.
 
 Este fichero habilita “yescrypt” que habilita contraseñas cifradas utilizando el algoritmo yescrypt.
 
-3) Ataques contra contraseñas en Sistemas Windows -Fichero SAM-
+**3) Ataques contra contraseñas en Sistemas Windows -Fichero SAM-**
+
 Descargamos rainbowcrack de la página http://project-rainbowcrack.com/ 
 En este caso he descargo el rainbowcrack1.8. Una vez descargado nos aparecerá una carpeta tal que así:
 
@@ -107,8 +108,10 @@ Una vez ejecutada la tabla rainbow si todo va bien debería de aparecer la contr
 
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/f639a462-ed09-42c1-9abc-ab1e41602a27)
 
-4) Ataques contra contraseñasen Sistemas Windows.
-- Caso 1: Utilizar alguna de las herramientas indicadas en el tema para obtener las claves del fichero SAM de los usuarios de un S.O. Windows.
+**4) Ataques contra contraseñasen Sistemas Windows.**
+
+**- Caso 1: Utilizar alguna de las herramientas indicadas en el tema para obtener las claves del fichero SAM de los usuarios de un S.O. Windows.**
+
 Descargamos OPHCRACK del siguiente enlace:
 https://ophcrack.sourceforge.io/download.php
 Y también descargaremos en tablas la XP free small
@@ -129,11 +132,13 @@ Por último pinchamos en crack y nos aparecerá la contraseñas desencriptada:
 
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/ad69787f-f763-431a-9b34-b046b685aa3b)
 
-- Caso 2: Utilizar Kali (Exploits Herramienta MetaSploit en línea de comandos y Armitage GUI) para acceder al fichero SAM de un Windows. A continuación utilizando alguna de las aplicaciones que proporciona esta distribución para craquearlas.
--Caso 3: Resetea la clave de administración utilizando alguna de las distribuciones LIVE indicadas en el tema
+**- Caso 2: Utilizar Kali (Exploits Herramienta MetaSploit en línea de comandos y Armitage GUI) para acceder al fichero SAM de un Windows. A continuación utilizando alguna de las aplicaciones que proporciona esta distribución para craquearlas.**
 
-5) Ataques contra contraseñas en Sistemas Linux
-Utiliza Backtrack y John The Ripper para descrubir las contraseñas encriptadas de un equipo Ubuntu.
+**-Caso 3: Resetea la clave de administración utilizando alguna de las distribuciones LIVE indicadas en el tema**
+
+**5) Ataques contra contraseñas en Sistemas Linux**
+**Utiliza Backtrack y John The Ripper para descrubir las contraseñas encriptadas de un equipo Ubuntu.**
+
 Para conseguir la contraseña de mi usuario en Kali Linux vamos a hacer lo siguiente:
 Iniciaremos con el siguiente comando:
 
@@ -149,7 +154,7 @@ Por último, haremos un john –show y el fichero que hemos creado anteriormente
 
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/4a0fd823-366f-462c-9d18-619f834df20f)
 
-6) Realiza un listado de este tipo de herramientas y analiza la instalación y configuración de 2 congeladores.
+**6) Realiza un listado de este tipo de herramientas y analiza la instalación y configuración de 2 congeladores.**
 
 -	Deep Freeze: es un administrador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. El funcionamiento es muy sencillo, protege las unidades del ordenador donde se encuentre instalado, impidiendo que se pueda guardar ningún tipo de archivo, y por tanto se presenta como una barrera clara para que los virus u otros archivos malignos queden instalados en el ordenador.
 
