@@ -1,5 +1,5 @@
-### 2) Configuración de Contraseñas Seguras en Windows y Linux
-### Para encontrar las directivas de contraseña en Windows Server nos iremos a:
+**2) Configuración de Contraseñas Seguras en Windows y Linux**
+**Para encontrar las directivas de contraseña en Windows Server nos iremos a:**
 
 Administrador del servidor >> Herramientas >> Directiva de seguridad local >> Directivas de cuenta >> Directiva de contraseña
 En la siguiente imagen muestro lo que aparecería una vez hemos accedido a esa ruta:
