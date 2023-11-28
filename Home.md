@@ -56,6 +56,7 @@ Ahora accederemos al directorio /pam.d/ y buscaremos el fichero common-password
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/e5a23f90-331e-435d-80fa-1a1e59b42e6d)
 
 Accederemos al fichero para editarlo.
+
 ![image](https://github.com/rcarper023/Seguridad/assets/146191521/34f6e5a4-0c8e-41c3-a7f6-28868333a763)
 
 Este fichero habilita “yescrypt” que habilita contraseñas cifradas utilizando el algoritmo yescrypt.
