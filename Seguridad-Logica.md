@@ -216,3 +216,34 @@ Si pinchamos en start time Freeze, iniciaremos la herramienta
 En esta imagen muestro que ya está la herramienta iniciada y lo siguiente es si queremos que se inicie la herramienta cada vez que se inicia el sistema.
 
 La última parte es si queremos excluir algún directorio o partición cuando la herramienta esté iniciada.
+
+7) GRUB
+
+a) Protege con contraseña el GRUB, para que no se pueda ejecutar secuencia de comandos, como root, en el arranque.
+
+b) Protege contraseña el arranque de los sistemas operativos.
+
+Instalamos el paquete grub con el siguiente comando:
+
+apt-get install grub2
+
+Ahora accedemos al fichero /etc/default/grub para añadir la línea de root y su contraseña
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/f28055f2-8775-4a77-8006-4c6fd1474bfc)
+
+Ahora actualizamos grub usando el siguiente comando:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/914a2e17-67cb-478c-93a2-c9e4008304ba)
+
+Creamos una contraseña hash con grub-mkpasswd-pbkdf2:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/0a52c3ae-9ea7-45d3-9fdc-dd4425769757)
+
+Añadimos el hash en el fichero /etc/grub.d/40_custom
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/16bb3605-9782-43ae-87b2-81fda18a3bb9)
+
+Reiniciamos el sistema y vemos que nos pide usuario y contraseña para poder acceder al sistema:
+
+![image](https://github.com/rcarper023/Seguridad/assets/146191521/cb19780c-4574-494b-9d5d-7d05d691236e)
+
