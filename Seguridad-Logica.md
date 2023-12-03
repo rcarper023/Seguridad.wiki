@@ -40,46 +40,6 @@ Descarga: https://ophcrack.sourceforge.io/download.php
 
 Manual de uso: https://joseconejos.wordpress.com/2018/06/10/como-recuperar-o-hackear-una-contrasena-con-ophcrack/
 
-Slax
-
-Slax es una minidistribución y Live CD del sistema operativo GNU/Linux, fundamentada en las distribuciones Slackware y Debian. Se caracteriza por su capacidad de ejecutarse directamente desde una unidad de CD, prescindiendo de la necesidad de instalación en un disco duro.
-
-Descarga: https://www.slax.org/?lang=es///en/download.php
-
-Manual de uso: https://tecnopedia.net/linux/instalar-slax-linux-en-tu-pendrive/
-
-Wifiway - Wifislax
-
-Wifislax es una distribución GNU/Linux en formato *. iso basada en Slackware con funcionalidades de LiveCD y LiveUSB pensada y diseñada para la auditoría de seguridad y relacionada con la seguridad informática en general.
-
-Enlace descarga: https://www.wifislax.com/category/download/versiones-anteriores/
-
-Manual de uso: https://www.wifislax.com/wp-content/uploads/2013/08/MANUAL-BASICO-WIFISLAX3.pdf
-
-Pwdump
-
-Pwdump es el nombre de varios programas de windows que permiten extraer los hashes LM y NTLM de cuentas de usuario locales desde el fichero SAM. Debe ser ejecutado con permisos de administrador
-
-Enlace descarga: http://foofus.net/goons/fizzgig/pwdump/downloads.htm
-
-Manual de uso: https://docs.bmc.com/docs/TSInfrastructure11304/pw-dump-937360450.html
-
-Cain & Abel
-
-Cain & Abel (frecuentemente abreviado a Cain) es una herramienta de recuperación de contraseñas para Microsoft Windows. Puede recuperar muchos tipos de contraseñas utilizando métodos como el sniffing de paquetes de red, también puede crackear varios hashes de contraseñas utilizando métodos maliciosos como ataques de diccionario, de fuerza bruta y ataques basados en "criptoanálisis"
-
-Enlace descarga: https://www.malavida.com/es/soft/cain-and-abel/
-
-Manual de uso: https://dis.um.es/~lopezquesada/documentos/IES_1314/SAD/curso/UT4/ActividadesAlumnos/grupo2/documentos/Tutorial_Cain.pdf
-
-L0pht Crack
-
-L0phtCrack es una herramienta de auditoría y recuperación de contraseñas (ahora llamada LC5), originalmente producida por Mudge de L0pht Heavy Industries. Es usada para verificar la debilidad de las contraseñas y algunas veces para recuperar las que se han olvidado o perdido en sistemas Microsoft Windows.
-
-Enlace descarga: https://l0phtcrack.gitlab.io/
-
-Manual de uso: https://www.youtube.com/watch?v=CzRqN8IQ-i0
-
 John the Ripper
 
 John the Ripper es una herramienta para recuperación de contraseñas. Originalmente desarrollado para el sistema operativo Unix, puede funcionar en quince plataformas diferentes
@@ -88,29 +48,37 @@ Comando descarga: sudo apt-get install john
 
 Manual de uso: https://www.fpgenred.es/Seguridad-Informatica-I/ms_sobre_john_the_ripper.html
 
-Windows Steady State
+Deep Freeze
 
-Windows SteadyState permite establecer Protección de disco de Windows para eliminar todos los cambios al reiniciar, para eliminar todos los cambios en una fecha y hora concretas, o para no eliminar los cambios.
-
-Enlace descarga: https://www.microsoft.com/es-es/download/details.aspx?id=6692
-
-Manual de uso: https://www.microsoft.com/es-es/download/details.aspx?id=22218
-
-Keepass Password Safe
-
-KeePass es una herramienta que te ayuda a tener todas tus contraseñas seguras almacenadas en un mismo lugar sin necesidad de tener que memorizarlas todas.
-
-Enlace descarga: https://keepass.info/download.html
-
-Manual de uso: https://www.youtube.com/watch?v=qpNlX2BcSh0
-
-DeepFreeze
-
-Deep Freeze es un controlador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. Las escrituras redirigidas desaparecen cuando el sistema es reiniciado, restaurando el equipo a su estado original.
+Deep Freeze es un administrador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. El funcionamiento es muy sencillo, protege las unidades del ordenador donde se encuentre instalado, impidiendo que se pueda guardar ningún tipo de archivo, y por tanto se presenta como una barrera clara para que los virus u otros archivos malignos queden instalados en el ordenador.
 
 Enlace descarga: https://www.faronics.com/es/downloads_es
 
 Manual de uso: https://www.faronics.com/assets/DFS_Manual_S.pdf
+
+Toolwiz
+
+Toolwiz Time Freeze es una herramienta de seguridad que te permitirá probar programas y realizar experimentos en Windows sin miedo a perder datos o la estabilidad del sistema. Esta herramienta también permite bloquear archivos y carpetas con contraseña para que no puedas borrarlos accidentalmente o por culpa de una aplicación o programa dañino.
+
+Descarga: https://www.toolwiz.com/products/toolwiz-time-freeze/
+
+Manual de uso: https://www.masqueunlapiz.com/index.php/manuales/manuales-en-pdf/30-congelar-ordenadores-con-toolwiz-time-freeze
+
+Reboot Restore Rx
+
+Reboot Restore Rx es la herramienta perfecta a la hora de usar ordenadores que sean de libre acceso al público como en bibliotecas, aulas de informática, etc. Ya que esta utilidad nos permite deshacer todos los cambios que se hayan realizado durante su uso al reiniciar Windows.
+
+Descarga: https://reboot-restore-rx.es.download.it/
+
+Manual de uso: https://support.horizondatasys.com/Default/Knowledgebase/Article/View/95/0/reboot-restore-rx-user-guide
+
+Windows Steady State
+
+Windows SteadyState permite establecer Protección de disco de Windows para eliminar todos los cambios al reiniciar, para eliminar todos los cambios en una fecha y hora concretas, o para no eliminar los cambios.
+
+Descarga: https://www.microsoft.com/es-es/download/details.aspx?id=6692
+
+Manual de uso: https://www.microsoft.com/es-es/download/details.aspx?id=22218
 
 
 **2) Configuración de Contraseñas Seguras en Windows y Linux**
