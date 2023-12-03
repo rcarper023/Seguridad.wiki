@@ -44,7 +44,7 @@ John the Ripper
 
 John the Ripper es una herramienta para recuperación de contraseñas. Originalmente desarrollado para el sistema operativo Unix, puede funcionar en quince plataformas diferentes
 
-Comando descarga: sudo apt-get install john
+Descarga: sudo apt-get install john
 
 Manual de uso: https://www.fpgenred.es/Seguridad-Informatica-I/ms_sobre_john_the_ripper.html
 
@@ -52,7 +52,7 @@ Deep Freeze
 
 Deep Freeze es un administrador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. El funcionamiento es muy sencillo, protege las unidades del ordenador donde se encuentre instalado, impidiendo que se pueda guardar ningún tipo de archivo, y por tanto se presenta como una barrera clara para que los virus u otros archivos malignos queden instalados en el ordenador.
 
-Enlace descarga: https://www.faronics.com/es/downloads_es
+Descarga: https://www.faronics.com/es/downloads_es
 
 Manual de uso: https://www.faronics.com/assets/DFS_Manual_S.pdf
 
