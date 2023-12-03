@@ -1,6 +1,6 @@
-**Actividad 1.- Búsqueda de Información
+**Actividad 1.- Búsqueda de Información**
 
-**Rainbowcrack
+Rainbowcrack
 
 RainbowCrack es una aplicación especializada en la generación de rainbow tables, las cuales son utilizadas en el proceso de crackeo de contraseñas. A diferencia de métodos convencionales de fuerza bruta, RainbowCrack se distingue por emplear extensas tablas de desencriptación que significativamente reducen el tiempo requerido para descifrar una contraseña. Este enfoque más eficiente permite acelerar el proceso de recuperación de contraseñas al aprovechar las precomputaciones realizadas en las rainbow tables.
 
