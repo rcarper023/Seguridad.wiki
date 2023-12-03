@@ -1,3 +1,118 @@
+**Actividad 1.- Búsqueda de Información
+
+**Rainbowcrack
+
+RainbowCrack es una aplicación especializada en la generación de rainbow tables, las cuales son utilizadas en el proceso de crackeo de contraseñas. A diferencia de métodos convencionales de fuerza bruta, RainbowCrack se distingue por emplear extensas tablas de desencriptación que significativamente reducen el tiempo requerido para descifrar una contraseña. Este enfoque más eficiente permite acelerar el proceso de recuperación de contraseñas al aprovechar las precomputaciones realizadas en las rainbow tables.
+
+Descarga: http://project-rainbowcrack.com/
+
+Manual de uso: https://www.youtube.com/watch?v=PmFcd--6_Dw
+
+Libpam-cracklib
+
+Libpam-cracklib es un módulo de configuración de políticas de contraseña diseñado para fortalecer la seguridad contra ataques de crackeo por fuerza bruta. Este componente contribuye a mejorar la robustez de las contraseñas y, por ende, la protección de sistemas contra intentos de descifrado mediante la imposición de medidas de seguridad más sólidas.
+
+Descarga: apt-get install libpam-cracklib
+
+Manual de uso: https://man7.org/linux/man-pages/man8/pam_cracklib.8.html
+
+Ultimate Boot CD
+
+Ultimate Boot CD es un conjunto de herramientas para realizar pruebas y diagnósticos que se pueden grabar en un Live CD. Este disco se usa, sobre todo, para poder ejecutar pruebas en un ordenador cuyo sistema operativo estuviese dañado y no arrancase bien.
+
+Descarga: https://www.ultimatebootcd.com/download.html
+
+Manual de uso: https://studylib.es/doc/710551/tutorial-de-uso--ultimate-boot-cd
+
+Grub
+
+GNU GRUB es un gestor de arranque que facilita el inicio de diversos sistemas operativos, tanto libres como privativos. Utiliza un método de arranque en cadena para permitir la ejecución de diferentes sistemas operativos desde un mismo sistema.
+
+Descarga: https://ftp.gnu.org/gnu/grub/
+
+Manual de uso: https://www.gnu.org/software/grub/grub-documentation.html
+
+Ophcrack
+
+Ophcrack es una herramienta especializada en el crackeo de contraseñas de Windows, basada en el uso de tablas Rainbow. Destaca por ser una implementación altamente eficiente de este método, desarrollada por los creadores de las tablas Rainbow.
+
+Descarga: https://ophcrack.sourceforge.io/download.php
+
+Manual de uso: https://joseconejos.wordpress.com/2018/06/10/como-recuperar-o-hackear-una-contrasena-con-ophcrack/
+
+Slax
+
+Slax es una minidistribución y Live CD del sistema operativo GNU/Linux, fundamentada en las distribuciones Slackware y Debian. Se caracteriza por su capacidad de ejecutarse directamente desde una unidad de CD, prescindiendo de la necesidad de instalación en un disco duro.
+
+Descarga: https://www.slax.org/?lang=es///en/download.php
+
+Manual de uso: https://tecnopedia.net/linux/instalar-slax-linux-en-tu-pendrive/
+
+Wifiway - Wifislax
+
+Wifislax es una distribución GNU/Linux en formato *. iso basada en Slackware con funcionalidades de LiveCD y LiveUSB pensada y diseñada para la auditoría de seguridad y relacionada con la seguridad informática en general.
+
+Enlace descarga: https://www.wifislax.com/category/download/versiones-anteriores/
+
+Manual de uso: https://www.wifislax.com/wp-content/uploads/2013/08/MANUAL-BASICO-WIFISLAX3.pdf
+
+Pwdump
+
+Pwdump es el nombre de varios programas de windows que permiten extraer los hashes LM y NTLM de cuentas de usuario locales desde el fichero SAM. Debe ser ejecutado con permisos de administrador
+
+Enlace descarga: http://foofus.net/goons/fizzgig/pwdump/downloads.htm
+
+Manual de uso: https://docs.bmc.com/docs/TSInfrastructure11304/pw-dump-937360450.html
+
+Cain & Abel
+
+Cain & Abel (frecuentemente abreviado a Cain) es una herramienta de recuperación de contraseñas para Microsoft Windows. Puede recuperar muchos tipos de contraseñas utilizando métodos como el sniffing de paquetes de red, también puede crackear varios hashes de contraseñas utilizando métodos maliciosos como ataques de diccionario, de fuerza bruta y ataques basados en "criptoanálisis"
+
+Enlace descarga: https://www.malavida.com/es/soft/cain-and-abel/
+
+Manual de uso: https://dis.um.es/~lopezquesada/documentos/IES_1314/SAD/curso/UT4/ActividadesAlumnos/grupo2/documentos/Tutorial_Cain.pdf
+
+L0pht Crack
+
+L0phtCrack es una herramienta de auditoría y recuperación de contraseñas (ahora llamada LC5), originalmente producida por Mudge de L0pht Heavy Industries. Es usada para verificar la debilidad de las contraseñas y algunas veces para recuperar las que se han olvidado o perdido en sistemas Microsoft Windows.
+
+Enlace descarga: https://l0phtcrack.gitlab.io/
+
+Manual de uso: https://www.youtube.com/watch?v=CzRqN8IQ-i0
+
+John the Ripper
+
+John the Ripper es una herramienta para recuperación de contraseñas. Originalmente desarrollado para el sistema operativo Unix, puede funcionar en quince plataformas diferentes
+
+Comando descarga: sudo apt-get install john
+
+Manual de uso: https://www.fpgenred.es/Seguridad-Informatica-I/ms_sobre_john_the_ripper.html
+
+Windows Steady State
+
+Windows SteadyState permite establecer Protección de disco de Windows para eliminar todos los cambios al reiniciar, para eliminar todos los cambios en una fecha y hora concretas, o para no eliminar los cambios.
+
+Enlace descarga: https://www.microsoft.com/es-es/download/details.aspx?id=6692
+
+Manual de uso: https://www.microsoft.com/es-es/download/details.aspx?id=22218
+
+Keepass Password Safe
+
+KeePass es una herramienta que te ayuda a tener todas tus contraseñas seguras almacenadas en un mismo lugar sin necesidad de tener que memorizarlas todas.
+
+Enlace descarga: https://keepass.info/download.html
+
+Manual de uso: https://www.youtube.com/watch?v=qpNlX2BcSh0
+
+DeepFreeze
+
+Deep Freeze es un controlador del núcleo que protege la integridad del disco duro redirigiendo la información que se va a escribir en el disco duro o partición protegida, dejando la información original intacta. Las escrituras redirigidas desaparecen cuando el sistema es reiniciado, restaurando el equipo a su estado original.
+
+Enlace descarga: https://www.faronics.com/es/downloads_es
+
+Manual de uso: https://www.faronics.com/assets/DFS_Manual_S.pdf
+
+
 **2) Configuración de Contraseñas Seguras en Windows y Linux**
 **Para encontrar las directivas de contraseña en Windows Server nos iremos a:**
 
